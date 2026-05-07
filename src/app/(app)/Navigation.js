@@ -35,6 +35,16 @@ const Navigation = ({ user }) => {
                                 active={usePathname() === '/dashboard'}>
                                 Dashboard
                             </NavLink>
+                            <NavLink
+                                href="/dictation"
+                                active={usePathname() === '/dictation'}>
+                                Dictation
+                            </NavLink>
+                            <NavLink
+                                href="/vocabularies"
+                                active={usePathname() === '/vocabularies'}>
+                                Vocabularies
+                            </NavLink>
                         </div>
                     </div>
 
@@ -109,6 +119,16 @@ const Navigation = ({ user }) => {
                             href="/dashboard"
                             active={usePathname() === '/dashboard'}>
                             Dashboard
+                        </ResponsiveNavLink>
+                        <ResponsiveNavLink
+                            href="/dictation"
+                            active={usePathname() === '/dictation'}>
+                            Dictation
+                        </ResponsiveNavLink>
+                        <ResponsiveNavLink
+                            href="/vocabularies"
+                            active={usePathname() === '/vocabularies'}>
+                            Vocabularies
                         </ResponsiveNavLink>
                     </div>
 
